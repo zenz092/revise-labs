@@ -1,0 +1,212 @@
+
+/* =======================
+   BASE STYLES
+======================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #4f46e5, #2563eb);
+    min-height:100vh;
+    color:white;
+    transition:0.3s;
+}
+
+/* =======================
+   DARK MODE
+======================= */
+
+body.dark{
+    background:#0b1220;
+    color:#e5e7eb;
+}
+
+/* =======================
+   HEADER
+======================= */
+
+header{
+    text-align:center;
+    padding:50px 20px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    letter-spacing:1px;
+}
+
+header p{
+    margin-top:10px;
+    opacity:0.85;
+    font-size:1.1rem;
+}
+
+/* =======================
+   DARK MODE BUTTON
+======================= */
+
+.toggle-btn{
+    margin-top:20px;
+    padding:10px 18px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    background:white;
+    color:black;
+    font-weight:600;
+    transition:0.2s;
+}
+
+.toggle-btn:hover{
+    transform:scale(1.03);
+}
+
+body.dark .toggle-btn{
+    background:#1f2937;
+    color:white;
+}
+
+/* =======================
+   MAIN LAYOUT
+======================= */
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:30px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+    gap:20px;
+}
+
+/* =======================
+   CARDS
+======================= */
+
+.card{
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(18px);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:20px;
+    padding:20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    transition:0.25s;
+}
+
+.card:hover{
+    transform: translateY(-6px);
+}
+
+body.dark .card{
+    background:#111827;
+    border:1px solid #1f2937;
+}
+
+/* =======================
+   HEADINGS
+======================= */
+
+.card h2{
+    margin-bottom:15px;
+}
+
+/* =======================
+   INPUTS
+======================= */
+
+input{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    margin-top:10px;
+    font-size:15px;
+    outline:none;
+}
+
+/* =======================
+   BUTTONS
+======================= */
+
+button{
+    width:100%;
+    margin-top:10px;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    background:#22c55e;
+    color:white;
+    font-size:15px;
+    cursor:pointer;
+    transition:0.2s;
+    font-weight:600;
+}
+
+button:hover{
+    background:#16a34a;
+    transform:scale(1.02);
+}
+
+/* =======================
+   TIMER
+======================= */
+
+#time{
+    text-align:center;
+    font-size:2.5rem;
+    margin:10px 0;
+}
+
+#mode{
+    text-align:center;
+    opacity:0.8;
+}
+
+/* =======================
+   EXAMS + TASKS + GOALS
+======================= */
+
+#examList div,
+#taskList div,
+#goalList div{
+    margin-top:10px;
+    padding:10px;
+    border-radius:12px;
+    background:rgba(255,255,255,0.15);
+}
+
+body.dark #examList div,
+body.dark #taskList div,
+body.dark #goalList div{
+    background:#1f2937;
+}
+
+/* =======================
+   PROGRESS BOX
+======================= */
+
+#progressBox p{
+    margin-top:10px;
+}
+
+#progressBox{
+    margin-top:20px;
+}
+
+/* =======================
+   TASK TEXT
+======================= */
+
+.task-text{
+    cursor:pointer;
+}
+
+.task-done{
+    text-decoration:line-through;
+    opacity:0.6;
+}

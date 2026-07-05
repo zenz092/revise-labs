@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revise Labs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🔬 Revise Labs</h1>
+    <p>Smarter tools to help you revise and improve</p>
+
+    <button class="toggle-btn" onclick="toggleDarkMode()">
+        🌙 Toggle Dark Mode
+    </button>
+</header>
+
+<div class="container">
+
+    <div class="card">
+    <h2>🎯 Daily Goals</h2>
+
+    <input type="text" id="goalInput" placeholder="e.g. Revise Biology">
+    <button onclick="addGoal()">Add Goal</button>
+
+    <div id="goalList"></div>
+</div>
+
+    <!-- Grade Calculator -->
+    <div class="card">
+        <h2>📊 Grade Calculator</h2>
+
+        <input type="number" id="grade" placeholder="Enter your score (%)">
+        <button onclick="checkGrade()">Calculate</button>
+
+        <h3 id="result"></h3>
+    </div>
+
+    <!-- Pomodoro Timer -->
+    <div class="card">
+        <h2>⏱ Study Timer</h2>
+
+        <h1 id="time">25:00</h1>
+        <h3 id="mode">📚 Study Session</h3>
+
+        <button onclick="startTimer()">Start</button>
+        <button onclick="pauseTimer()">Pause</button>
+        <button onclick="resetTimer()">Reset</button>
+    </div>
+
+    <!-- Exam Countdown -->
+    <div class="card">
+        <h2>📅 Exam Countdown</h2>
+
+        <input type="text" id="examName" placeholder="Exam name">
+        <input type="date" id="examDate">
+
+        <button onclick="addExam()">Add Exam</button>
+
+        <div id="examList"></div>
+    </div>
+
+    <!-- 📝 Revision Planner -->
+    <div class="card">
+        <h2>📝 Revision Planner</h2>
+
+        <input type="text" id="taskInput" placeholder="Add a revision task">
+
+        <button onclick="addTask()">Add Task</button>
+
+        <div id="taskList"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
